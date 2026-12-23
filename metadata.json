@@ -1,0 +1,6 @@
+{
+  "name": "SismoVE",
+  "description": "Alerta sísmica temprana en tiempo real y monitoreo de actividad telúrica exclusivamente para Venezuela.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

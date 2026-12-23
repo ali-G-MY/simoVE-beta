@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF0B1016</color>
+    <color name="slate_surface">#FF101720</color>
+    <color name="teal_accent">#FF10D9A0</color>
+    <color name="amber_signal">#FFF5A623</color>
+    <color name="crimson_alert">#FFFF3B4E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

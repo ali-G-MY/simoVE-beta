@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">SismoVE</string>
+    <string name="nav_radar">Radar</string>
+    <string name="nav_sismos">Sismos</string>
+    <string name="nav_alertas">Alertas</string>
+    <string name="nav_guia">Guía</string>
+    <string name="notification_channel_alert_name">Alertas Sísmicas Tempranas</string>
+    <string name="notification_channel_alert_desc">Notificaciones prioritarias cuando se detectan sismos en tiempo real en Venezuela.</string>
+    <string name="notification_channel_sensor_name">Monitor Sísmico Local</string>
+    <string name="notification_channel_sensor_desc">Avisos cuando el acelerómetro del teléfono detecta vibración sostenida compatible con ondas sísmicas.</string>
+    <string name="notification_channel_monitor_name">Vigilancia Sísmica 24/7</string>
+    <string name="notification_channel_monitor_desc">Mantiene SismoVE atento en segundo plano todos los días para alertar sismos en Venezuela.</string>
+    <string name="emergency_action_duck">Agáchate</string>
+    <string name="emergency_action_cover">Cúbrete</string>
+    <string name="emergency_action_hold">Sujétate</string>
+    <string name="cd_venezuela_map">Mapa sísmico interactivo de Venezuela con fallas tectónicas y epicentros recientes</string>
+    <string name="cd_seismograph">Sismógrafo en vivo del acelerómetro del dispositivo</string>
+    <string name="cd_safety_banner">Ilustración del equipo de emergencia sísmica</string>
+    <string name="cd_refresh">Actualizar datos sísmicos</string>
+    <string name="cd_location">Seleccionar ubicación en Venezuela</string>
+    <string name="cd_share_event">Compartir información del sismo</string>
+    <string name="cd_open_source">Abrir reporte en USGS</string>
+</resources>
